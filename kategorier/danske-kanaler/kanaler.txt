@@ -21,4 +21,4 @@ TV3+|https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736|https://i
 TV from the Danish Parliament|https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8|https://i.imgur.com/RqQDUzX.png|TVfromtheDanishParliament.dk@SD
 TV Storbyen|https://5eeb3940cfaa0.streamlock.net/webtv_live/_definst_/mp4:kanalnordvest/playlist.m3u8|https://i.ibb.co/X5h3hJL/tvstb.png|TVStorbyen.dk@SD
 TVMarineret|http://sdream.info:8080/hls/livestream/index.m3u8|https://i.imgur.com/r1Caske.jpg|TVMarineret.dk@SD
-TV 2 Kosmopol|https://content.jwplatform.com/live/broadcast/P9pBJPnp.m3u8|logos/tv2-kosmopol.svg|TV2Kosmopol.dk@SD
+TV 2 Kosmopol|https://content.jwplatform.com/live/broadcast/P9pBJPnp.m3u8|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6h9I1Tm2VmWjECFu0gTXWLzpeSTjuSmhbCbrCWHofqQ&s|TV2Kosmopol.dk@SD
