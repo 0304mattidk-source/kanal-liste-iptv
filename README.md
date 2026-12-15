@@ -4,18 +4,18 @@ Dette repository indeholder kategorier, kanalnavne, streamadresser, logoer og EP
 
 ## Kategorier
 
-Kategoriernes rækkefølge og visningsnavne styres af `categories.json`. En kanal kan optræde i flere kategorier, så den kan findes både efter kanaltype og indholdstype.
+Kategoriernes rækkefølge i `categories.json` er den fælles rækkefølge, som både venstremenuen og kanalernes kategorioverskrifter skal følge i TV-guiden.
 
 - Danske kanaler
 - Nyheder
 - Sport
+- Underholdning
 - Reality
 - Crime & Cops
-- Underholdning
-- Serier
-- Komedie
 - Film
 - Dokumentar
+- Serier
+- Komedie
 - Børn
 - Livsstil
 - Kultur
@@ -23,7 +23,6 @@ Kategoriernes rækkefølge og visningsnavne styres af `categories.json`. En kana
 - Religion
 - Motor
 - Internationale
-
 ## Kanalformat
 
 Hver kategori har sin egen `kanaler.txt` og en `logos/`-mappe til lokale logoer.
@@ -34,7 +33,7 @@ Hver kategori har sin egen `kanaler.txt` og en `logos/`-mappe til lokale logoer.
 kanalnavn|stream_url|logo|epg_id
 ```
 
-Logo-feltet kan være en HTTPS-adresse eller en lokal sti relativt til kategoriens mappe, fx `logos/tv2-kosmopol.svg`.
+Logo-feltet kan være en HTTPS-adresse eller en lokal sti relativt til kategoriens mappe, fx `logos/dr1.svg`.
 
 ## Danske sprogkanaler
 
@@ -50,7 +49,7 @@ Bemærk, at playlisten er en **dansk-sproget** liste. Den indeholder derfor ogs�
 - Logo-URL'er fra kildelisten er bevaret.
 - Lokale logoer lægges i kategoriens `logos/`-mappe.
 - Lokale logo-stier i `kanaler.txt` er relative til kategoriens mappe.
-- TV 2 Kosmopols logo ligger lokalt i både `danske-kanaler/logos/` og `nyheder/logos/`.
+- TV 2 Kosmopols logo bruger en ekstern billed-URL i kanalposterne; det er ikke gemt som et lokalt SVG-logo.
 
 ## Streamstatus og rettigheder
 
