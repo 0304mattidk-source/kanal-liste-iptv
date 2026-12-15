@@ -1,3 +1,4 @@
 # nyheder
 # Format: kanalnavn|stream_url|logo|epg_id
-TV 2 Kosmopol|https://content.jwplatform.com/live/broadcast/P9pBJPnp.m3u8|logos/tv2-kosmopol.svg|
+TV 2 News|https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566|https://i.imgur.com/7oFcuJd.png|TV2News.dk@SD
+TV 2 Kosmopol|https://content.jwplatform.com/live/broadcast/P9pBJPnp.m3u8|logos/tv2-kosmopol.svg|TV2Kosmopol.dk@SD
