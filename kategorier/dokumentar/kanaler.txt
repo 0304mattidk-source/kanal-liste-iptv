@@ -1,3 +1,8 @@
 # dokumentar
-# Én kanal pr. linje:
-# kanalnavn|stream_url|logo_url|epg_id
+# Format: kanalnavn|stream_url|logo|epg_id
+6'eren|https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057|https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/6%27eren_%26_Kutonen_Logo_2024.svg/960px-6%27eren_%26_Kutonen_Logo_2024.svg.png|6eren.dk@SD
+Investigation Discovery|https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985|https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png|InvestigationDiscovery.se@SD
+Pluto TV Alien Invasion|https://jmp2.uk/plu-650999b86a841400083bd1ab.m3u8|https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png|PlutoTVAlienInvasion.se@DK
+Pluto TV Dokumentar|https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8|https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png|PlutoTVDokumentar.se@DK
+Pluto TV Space|https://jmp2.uk/plu-61b86c6ef30f5d0007e4c6d1.m3u8|https://images.pluto.tv/channels/61b86c6ef30f5d0007e4c6d1/colorLogoPNG.png|PlutoTVSpace.se@DK
+Pluto TV Verdenskrigene|https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8|https://images.pluto.tv/channels/677d397b60fbeb00084b0bff/colorLogoPNG_1759437735629.png|PlutoTVVerdenskrigene.se@DK
