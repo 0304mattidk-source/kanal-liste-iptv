@@ -1,0 +1,10 @@
+# crime-and-cops
+# Format: kanalnavn|stream_url|logo|epg_id
+Bull|https://jmp2.uk/plu-6964b982ca459f9b939da8e6.m3u8|https://images.pluto.tv/channels/6964b982ca459f9b939da8e6/colorLogoPNG_1770900947317.png|Bull.se@DK
+Investigation Discovery|https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985|https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png|InvestigationDiscovery.se@SD
+Judge Judy|https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8|https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoPNG.png|JudgeJudy.se@DK
+Medium|https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8|https://images.pluto.tv/channels/68f0f54ca362b63a8df4d5a9/colorLogoPNG_1760622009795.png|Medium.se@DK
+NCIS: Det bedste med Gibbs|https://jmp2.uk/plu-6901d952ec12c3c759fdc7cd.m3u8|https://images.pluto.tv/channels/6901d952ec12c3c759fdc7cd/colorLogoPNG_1763121346503.png|NCISDetbedstemedGibbs.se@DK
+NCIS: Det bedste med Tony & Ziva|https://jmp2.uk/plu-68921b2f4fa995eff24df6c8.m3u8|https://images.pluto.tv/channels/68921b2f4fa995eff24df6c8/colorLogoPNG_1756105299557.png|NCISDetbedstemedTonyZiva.se@DK
+Reno 911|https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8|https://images.pluto.tv/channels/65e9766eec9fda0008cb418a/colorLogoPNG.png|Reno911.se@DK
+Scorpion|https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8|https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png|Scorpion.se@DK
