@@ -1,0 +1,3 @@
+# kultur
+# Format: kanalnavn|stream_url|logo|epg_id
+DR2|https://drlivedr2hls.akamaized.net/hls/live/2113623/drlivedr2/master.m3u8|https://i.imgur.com/7bYtukP.png|DR2.dk@SD
