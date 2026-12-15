@@ -1,0 +1,8 @@
+# livsstil
+# Format: kanalnavn|stream_url|logo|epg_id
+Boligkob i blinde|https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8|https://images.pluto.tv/channels/63c6a27a4faf1c0007b48f7b/colorLogoPNG.png|Boligkobiblinde.se@DK
+Koch'en pa toppen|https://jmp2.uk/plu-660d667519ca71000849a1e1.m3u8|https://images.pluto.tv/channels/660d667519ca71000849a1e1/colorLogoPNG.png|Kochenpatoppen.se@DK
+MasterChef Danmarks storste madtalenter|https://jmp2.uk/plu-61c19edbf535220007075c4e.m3u8|https://images.pluto.tv/channels/61c19edbf535220007075c4e/colorLogoPNG.png|MasterChefDanmarksstorstemadtalenter.se@DK
+Med kniven for struben|https://jmp2.uk/plu-63e3b33e8795f300087e6a46.m3u8|https://images.pluto.tv/channels/63e3b33e8795f300087e6a46/colorLogoPNG.png|Medknivenforstruben.se@DK
+Skonne ombygninger|https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8|https://images.pluto.tv/channels/61c19d329b8260000744331b/colorLogoPNG.png|Skonneombygninger.se@DK
+Til Middag Hos|https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8|https://images.pluto.tv/channels/61c1a05ef30f5d0007e562f3/colorLogoPNG.png|TilMiddagHos.se@DK
