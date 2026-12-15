@@ -1,3 +1,3 @@
 # danske-kanaler
 # Format: kanalnavn|stream_url|logo|epg_id
-TV 2 Kosmopol|https://content.jwplatform.com/live/broadcast/P9pBJPnp.m3u8|https://upload.wikimedia.org/wikipedia/commons/a/ab/TV_2_Kosmopol_2023.svg|
+TV 2 Kosmopol|https://content.jwplatform.com/live/broadcast/P9pBJPnp.m3u8|logos/tv2-kosmopol.svg|
