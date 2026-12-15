@@ -1,0 +1,28 @@
+# reality
+# Format: kanalnavn|stream_url|logo|epg_id
+Are You The One?|https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8|https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoPNG.png|AreYouTheOne.se@DK
+Auction Hunters|https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8|https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png|AuctionHunters.se@DK
+Boligkob i blinde|https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8|https://images.pluto.tv/channels/63c6a27a4faf1c0007b48f7b/colorLogoPNG.png|Boligkobiblinde.se@DK
+Britain's Next Top Model|https://jmp2.uk/plu-67a09ddc21af380008088dc3.m3u8|https://images.pluto.tv/channels/67a09ddc21af380008088dc3/colorLogoPNG.png|BritainsNextTopModel.se@DK
+Dallas Cowboys Cheerleaders|https://jmp2.uk/plu-64e87c6b28cec700088ceb55.m3u8|https://images.pluto.tv/channels/64e87c6b28cec700088ceb55/colorLogoPNG.png|DallasCowboysCheerleaders.se@DK
+Dating Naked UK|https://jmp2.uk/plu-692edc78d52ea9e4858cf78f.m3u8|https://images.pluto.tv/channels/692edc78d52ea9e4858cf78f/colorLogoPNG_1768226003744.png|DatingNakedUK.se@DK
+Familien fra Bryggen|https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8|https://images.pluto.tv/channels/61c19c8c9863900007acaa57/colorLogoPNG.png|FamilienfraBryggen.se@DK
+FBoy Island|https://jmp2.uk/plu-6790d6c7bc03978b9bfbfd44.m3u8|https://images.pluto.tv/channels/6790d6c7bc03978b9bfbfd44/colorLogoPNG.png|FBoyIsland.se@DK
+For laekker til love|https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8|https://images.pluto.tv/channels/6272511cb389bb0007b30b09/colorLogoPNG.png|Forlaekkertillove.se@DK
+Forsidefruer|https://jmp2.uk/plu-61c19dcefbb4b50007d242e1.m3u8|https://images.pluto.tv/channels/61c19dcefbb4b50007d242e1/colorLogoPNG.png|Forsidefruer.se@DK
+Geordie Shore|https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8|https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png|GeordieShore.se@DK
+Gustav & Linse pa udebane|https://jmp2.uk/plu-69c290eeed1b1f1acb446dd8.m3u8|https://images.pluto.tv/channels/69c290eeed1b1f1acb446dd8/colorLogoPNG_1778675778733.png|GustavLinsepaudebane.se@DK
+Jersey Shore Family Vacation|https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8|https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png|JerseyShoreFamilyVacation.se@DK
+Langt fra Bryggen|https://jmp2.uk/plu-654a3fe6986ad20008a42add.m3u8|https://images.pluto.tv/channels/654a3fe6986ad20008a42add/colorLogoPNG.png|LangtfraBryggen.se@DK
+Luksusfaelden|https://jmp2.uk/plu-61c19b7785706b00072d421a.m3u8|https://images.pluto.tv/channels/61c19b7785706b00072d421a/colorLogoPNG.png|Luksusfaelden.se@DK
+MasterChef Danmarks storste madtalenter|https://jmp2.uk/plu-61c19edbf535220007075c4e.m3u8|https://images.pluto.tv/channels/61c19edbf535220007075c4e/colorLogoPNG.png|MasterChefDanmarksstorstemadtalenter.se@DK
+Med kniven for struben|https://jmp2.uk/plu-63e3b33e8795f300087e6a46.m3u8|https://images.pluto.tv/channels/63e3b33e8795f300087e6a46/colorLogoPNG.png|Medknivenforstruben.se@DK
+Mit plastikmareridt|https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8|https://images.pluto.tv/channels/643814ef479f6400086ff043/colorLogoPNG.png|Mitplastikmareridt.se@DK
+MTV Ex On The Beach|https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8|https://images.pluto.tv/channels/61c0909b872c650008ed42e4/colorLogoPNG.png|MTVExOnTheBeach.se@DK
+MTV The Hills|https://jmp2.uk/plu-61c09039ebd75200072587f9.m3u8|https://images.pluto.tv/channels/61c09039ebd75200072587f9/colorLogoPNG.png|MTVTheHills.se@DK
+Paradise|https://jmp2.uk/plu-629e095e511d4b00070c9f44.m3u8|https://images.pluto.tv/channels/629e095e511d4b00070c9f44/colorLogoPNG.png|Paradise.se@DK
+Paradise Hotel|https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8|https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png|ParadiseHotel.se@DK
+Paradise Hotel: Under lagnerne|https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8|https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png|ParadiseHotelUnderlagnerne.se@DK
+Robinson Ekspeditionen|https://jmp2.uk/plu-63a42df60cc44a0007dd47f8.m3u8|https://images.pluto.tv/channels/63a42df60cc44a0007dd47f8/colorLogoPNG.png|RobinsonEkspeditionen.se@DK
+Skonne ombygninger|https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8|https://images.pluto.tv/channels/61c19d329b8260000744331b/colorLogoPNG.png|Skonneombygninger.se@DK
+Til Middag Hos|https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8|https://images.pluto.tv/channels/61c1a05ef30f5d0007e562f3/colorLogoPNG.png|TilMiddagHos.se@DK
