@@ -18,10 +18,34 @@
     "logo_directory": "kategorier/sport/logos"
   },
   {
+    "id": "reality",
+    "name": "Reality",
+    "path": "kategorier/reality/kanaler.txt",
+    "logo_directory": "kategorier/reality/logos"
+  },
+  {
+    "id": "crime-and-cops",
+    "name": "Crime & Cops",
+    "path": "kategorier/crime-and-cops/kanaler.txt",
+    "logo_directory": "kategorier/crime-and-cops/logos"
+  },
+  {
     "id": "underholdning",
     "name": "Underholdning",
     "path": "kategorier/underholdning/kanaler.txt",
     "logo_directory": "kategorier/underholdning/logos"
+  },
+  {
+    "id": "serier",
+    "name": "Serier",
+    "path": "kategorier/serier/kanaler.txt",
+    "logo_directory": "kategorier/serier/logos"
+  },
+  {
+    "id": "komedie",
+    "name": "Komedie",
+    "path": "kategorier/komedie/kanaler.txt",
+    "logo_directory": "kategorier/komedie/logos"
   },
   {
     "id": "film",
@@ -40,6 +64,36 @@
     "name": "Børn",
     "path": "kategorier/boern/kanaler.txt",
     "logo_directory": "kategorier/boern/logos"
+  },
+  {
+    "id": "livsstil",
+    "name": "Livsstil",
+    "path": "kategorier/livsstil/kanaler.txt",
+    "logo_directory": "kategorier/livsstil/logos"
+  },
+  {
+    "id": "kultur",
+    "name": "Kultur",
+    "path": "kategorier/kultur/kanaler.txt",
+    "logo_directory": "kategorier/kultur/logos"
+  },
+  {
+    "id": "politik",
+    "name": "Politik",
+    "path": "kategorier/politik/kanaler.txt",
+    "logo_directory": "kategorier/politik/logos"
+  },
+  {
+    "id": "religion",
+    "name": "Religion",
+    "path": "kategorier/religion/kanaler.txt",
+    "logo_directory": "kategorier/religion/logos"
+  },
+  {
+    "id": "motor",
+    "name": "Motor",
+    "path": "kategorier/motor/kanaler.txt",
+    "logo_directory": "kategorier/motor/logos"
   },
   {
     "id": "internationale",
