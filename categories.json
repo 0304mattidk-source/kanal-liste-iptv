@@ -2,41 +2,49 @@
   {
     "id": "danske-kanaler",
     "name": "Danske kanaler",
-    "path": "kategorier/danske-kanaler/kanaler.txt"
+    "path": "kategorier/danske-kanaler/kanaler.txt",
+    "logo_directory": "kategorier/danske-kanaler/logos"
   },
   {
     "id": "nyheder",
     "name": "Nyheder",
-    "path": "kategorier/nyheder/kanaler.txt"
+    "path": "kategorier/nyheder/kanaler.txt",
+    "logo_directory": "kategorier/nyheder/logos"
   },
   {
     "id": "sport",
     "name": "Sport",
-    "path": "kategorier/sport/kanaler.txt"
+    "path": "kategorier/sport/kanaler.txt",
+    "logo_directory": "kategorier/sport/logos"
   },
   {
     "id": "underholdning",
     "name": "Underholdning",
-    "path": "kategorier/underholdning/kanaler.txt"
+    "path": "kategorier/underholdning/kanaler.txt",
+    "logo_directory": "kategorier/underholdning/logos"
   },
   {
     "id": "film",
     "name": "Film",
-    "path": "kategorier/film/kanaler.txt"
+    "path": "kategorier/film/kanaler.txt",
+    "logo_directory": "kategorier/film/logos"
   },
   {
     "id": "dokumentar",
     "name": "Dokumentar",
-    "path": "kategorier/dokumentar/kanaler.txt"
+    "path": "kategorier/dokumentar/kanaler.txt",
+    "logo_directory": "kategorier/dokumentar/logos"
   },
   {
     "id": "boern",
     "name": "Børn",
-    "path": "kategorier/boern/kanaler.txt"
+    "path": "kategorier/boern/kanaler.txt",
+    "logo_directory": "kategorier/boern/logos"
   },
   {
     "id": "internationale",
     "name": "Internationale",
-    "path": "kategorier/internationale/kanaler.txt"
+    "path": "kategorier/internationale/kanaler.txt",
+    "logo_directory": "kategorier/internationale/logos"
   }
 ]
