@@ -18,6 +18,12 @@
     "logo_directory": "kategorier/sport/logos"
   },
   {
+    "id": "underholdning",
+    "name": "Underholdning",
+    "path": "kategorier/underholdning/kanaler.txt",
+    "logo_directory": "kategorier/underholdning/logos"
+  },
+  {
     "id": "reality",
     "name": "Reality",
     "path": "kategorier/reality/kanaler.txt",
@@ -30,10 +36,16 @@
     "logo_directory": "kategorier/crime-and-cops/logos"
   },
   {
-    "id": "underholdning",
-    "name": "Underholdning",
-    "path": "kategorier/underholdning/kanaler.txt",
-    "logo_directory": "kategorier/underholdning/logos"
+    "id": "film",
+    "name": "Film",
+    "path": "kategorier/film/kanaler.txt",
+    "logo_directory": "kategorier/film/logos"
+  },
+  {
+    "id": "dokumentar",
+    "name": "Dokumentar",
+    "path": "kategorier/dokumentar/kanaler.txt",
+    "logo_directory": "kategorier/dokumentar/logos"
   },
   {
     "id": "serier",
@@ -46,18 +58,6 @@
     "name": "Komedie",
     "path": "kategorier/komedie/kanaler.txt",
     "logo_directory": "kategorier/komedie/logos"
-  },
-  {
-    "id": "film",
-    "name": "Film",
-    "path": "kategorier/film/kanaler.txt",
-    "logo_directory": "kategorier/film/logos"
-  },
-  {
-    "id": "dokumentar",
-    "name": "Dokumentar",
-    "path": "kategorier/dokumentar/kanaler.txt",
-    "logo_directory": "kategorier/dokumentar/logos"
   },
   {
     "id": "boern",
