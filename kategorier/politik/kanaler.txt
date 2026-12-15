@@ -1,0 +1,5 @@
+# politik
+# Format: kanalnavn|stream_url|logo|epg_id
+EbS|https://streams.prd.commavservices.eu/live/ebs/index.m3u8|https://i.imgur.com/DIIRPNN.png|EbS.be@SD
+EbS+|https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8|https://i.imgur.com/7V012zQ.png|EbSPlus.be@SD
+TV from the Danish Parliament|https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8|https://i.imgur.com/RqQDUzX.png|TVfromtheDanishParliament.dk@SD
