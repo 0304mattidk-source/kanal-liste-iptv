@@ -1,0 +1,3 @@
+# dokumentar
+# Én kanal pr. linje:
+# kanalnavn|stream_url|logo_url|epg_id
