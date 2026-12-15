@@ -1,40 +1,32 @@
 # TV Guide – kanallister
 
-Dette repository indeholder kanaldata til TV Guide-appen til Samsung Tizen.
+Dette repository indeholder kategorier, kanalnavne, streamadresser, logoer og EPG-id'er til TV Guide-appen.
 
-## Struktur
+## Kategorier
 
-Hver mappe under `kategorier/` er en kategori i TV-guiden. Hver kategori har en `kanaler.txt` og en `logos/`-mappe til logoer, der er gemt direkte i repositoryet.
+Kategoriernes rækkefølge og visningsnavne styres af `categories.json`. En kanal kan optræde i flere kategorier, så den kan findes både efter kanaltype og indholdstype.
 
-```text
-kategorier/
-  danske-kanaler/
-    kanaler.txt
-    logos/
-  nyheder/
-    kanaler.txt
-    logos/
-  sport/
-    kanaler.txt
-    logos/
-  underholdning/
-    kanaler.txt
-    logos/
-  film/
-    kanaler.txt
-    logos/
-  dokumentar/
-    kanaler.txt
-    logos/
-  boern/
-    kanaler.txt
-    logos/
-  internationale/
-    kanaler.txt
-    logos/
-```
+- Danske kanaler
+- Nyheder
+- Sport
+- Reality
+- Crime & Cops
+- Underholdning
+- Serier
+- Komedie
+- Film
+- Dokumentar
+- Børn
+- Livsstil
+- Kultur
+- Politik
+- Religion
+- Motor
+- Internationale
 
-## Format for kanaler.txt
+## Kanalformat
+
+Hver kategori har sin egen `kanaler.txt` og en `logos/`-mappe til lokale logoer.
 
 Én kanal pr. linje:
 
@@ -42,20 +34,26 @@ kategorier/
 kanalnavn|stream_url|logo|epg_id
 ```
 
-Logo-feltet kan indeholde enten en fuld HTTPS-adresse eller en lokal sti relativt til kategorimappen, fx `logos/kanal.svg`. Se [FORMAT.md](FORMAT.md) for detaljer.
+Logo-feltet kan være en HTTPS-adresse eller en lokal sti relativt til kategoriens mappe, fx `logos/tv2-kosmopol.svg`.
 
-## Kategorier
+## Danske sprogkanaler
 
-Kategoriernes rækkefølge, visningsnavne og stier er defineret i `categories.json`. TV-guiden beregner automatisk antallet af kanaler ud fra tekstfilerne.
+Den 15. december 2026 blev alle **121 poster** fra iptv-orgs danske sprog-playliste importeret og fordelt efter playlistens `group-title`. Derudover er TV 2 Kosmopol bevaret som en separat manuel post under både **Danske kanaler** og **Nyheder**.
 
-## Direkte links til appen
+Kilde: [iptv-org – Danish language playlist](https://iptv-org.github.io/iptv/languages/dan.m3u)  
+Kildekode/udgivelsesgren: [iptv-org/iptv – gh-pages/languages/dan.m3u](https://github.com/iptv-org/iptv/blob/gh-pages/languages/dan.m3u)
 
-Eksempel på kanalfil:
-`https://raw.githubusercontent.com/0304mattidk-source/kanal-liste-iptv/main/kategorier/danske-kanaler/kanaler.txt`
+Bemærk, at playlisten er en **dansk-sproget** liste. Den indeholder derfor også udenlandske kanaler med dansk lyd eller distribution. Disse er placeret under **Internationale** og deres relevante indholdskategorier.
 
-## Vigtigt
+## Logoer
 
-- Brug kun streamadresser, som du har ret til at tilgå og distribuere.
-- Repositoryet indeholder kanalmetadata og links; det hoster ikke selve videostreamene.
-- Logoer kan gemmes lokalt i kategoriens `logos/`-mappe, så appen ikke behøver en separat ekstern logo-URL.
-- Hold streamadresser og logoer opdaterede.
+- Logo-URL'er fra kildelisten er bevaret.
+- Lokale logoer lægges i kategoriens `logos/`-mappe.
+- Lokale logo-stier i `kanaler.txt` er relative til kategoriens mappe.
+- TV 2 Kosmopols logo ligger lokalt i både `danske-kanaler/logos/` og `nyheder/logos/`.
+
+## Streamstatus og rettigheder
+
+Kildelisten er community-vedligeholdt. Nogle streams kan være geografisk blokerede, midlertidigt utilgængelige eller ikke sende hele døgnet. At en URL findes i listen er ikke en garanti for, at den virker på dit TV eller at den er tilgængelig i Danmark.
+
+Brug kun streamadresser, som du har ret til at tilgå. Repositoryet indeholder links og metadata; det hoster ikke videostreamene.
