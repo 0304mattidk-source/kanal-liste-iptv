@@ -1,0 +1,3 @@
+# motor
+# Format: kanalnavn|stream_url|logo|epg_id
+Pluto TV Motor|https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8|https://images.pluto.tv/channels/68ac51dede4a734954b5a67a/colorLogoPNG_1761126157471.png|PlutoTVMotor.se@DK
