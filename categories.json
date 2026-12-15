@@ -1,0 +1,42 @@
+[
+  {
+    "id": "danske-kanaler",
+    "name": "Danske kanaler",
+    "path": "kategorier/danske-kanaler/kanaler.txt"
+  },
+  {
+    "id": "nyheder",
+    "name": "Nyheder",
+    "path": "kategorier/nyheder/kanaler.txt"
+  },
+  {
+    "id": "sport",
+    "name": "Sport",
+    "path": "kategorier/sport/kanaler.txt"
+  },
+  {
+    "id": "underholdning",
+    "name": "Underholdning",
+    "path": "kategorier/underholdning/kanaler.txt"
+  },
+  {
+    "id": "film",
+    "name": "Film",
+    "path": "kategorier/film/kanaler.txt"
+  },
+  {
+    "id": "dokumentar",
+    "name": "Dokumentar",
+    "path": "kategorier/dokumentar/kanaler.txt"
+  },
+  {
+    "id": "boern",
+    "name": "Børn",
+    "path": "kategorier/boern/kanaler.txt"
+  },
+  {
+    "id": "internationale",
+    "name": "Internationale",
+    "path": "kategorier/internationale/kanaler.txt"
+  }
+]
