@@ -1,3 +1,102 @@
 # internationale
-# Én kanal pr. linje:
-# kanalnavn|stream_url|logo_url|epg_id
+# Format: kanalnavn|stream_url|logo|epg_id
+7th Heaven|https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8|https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png|7thHeaven.se@DK
+2900 Happiness|https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8|https://images.pluto.tv/channels/6720bc6cdaad7f000872a6e2/colorLogoPNG.png|2900Happiness.se@DK
+Are You The One?|https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8|https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoPNG.png|AreYouTheOne.se@DK
+Auction Hunters|https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8|https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png|AuctionHunters.se@DK
+Avatar|https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8|https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png|Avatar.se@DK
+Awkward|https://jmp2.uk/plu-61c0925c738ecd000882450a.m3u8|https://images.pluto.tv/channels/61c0925c738ecd000882450a/colorLogoPNG.png|Awkward.se@DK
+Beavis and Butt-Head|https://jmp2.uk/plu-6486e8984cfc2c0008b6844e.m3u8|https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoPNG.png|BeavisandButtHead.se@DK
+Becker|https://jmp2.uk/plu-672e157d7d5da5000812872d.m3u8|https://images.pluto.tv/channels/672e157d7d5da5000812872d/colorLogoPNG-1731073515797.png|Becker.se@DK
+Best of MTV|https://jmp2.uk/plu-632aff5e44111b00076ad9b1.m3u8|https://images.pluto.tv/channels/632aff5e44111b00076ad9b1/colorLogoPNG_1767773210944.png|BestofMTV.se@DK
+BET|https://jmp2.uk/plu-61c1939b8929e40007ff6382.m3u8|https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png|BET.se@DK
+Boligkob i blinde|https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8|https://images.pluto.tv/channels/63c6a27a4faf1c0007b48f7b/colorLogoPNG.png|Boligkobiblinde.se@DK
+Britain's Next Top Model|https://jmp2.uk/plu-67a09ddc21af380008088dc3.m3u8|https://images.pluto.tv/channels/67a09ddc21af380008088dc3/colorLogoPNG.png|BritainsNextTopModel.se@DK
+Broad City|https://jmp2.uk/plu-65cba73611ced700082123bc.m3u8|https://images.pluto.tv/channels/65cba73611ced700082123bc/colorLogoPNG.png|BroadCity.se@DK
+Brondby TV|https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8|https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png|BrondbyTV.se@DK
+Bull|https://jmp2.uk/plu-6964b982ca459f9b939da8e6.m3u8|https://images.pluto.tv/channels/6964b982ca459f9b939da8e6/colorLogoPNG_1770900947317.png|Bull.se@DK
+Caroline in the City|https://jmp2.uk/plu-66a7aa44cd0d31000843942b.m3u8|https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoPNG.png|CarolineintheCity.se@DK
+Chappelle's Show|https://jmp2.uk/plu-65e976ad0d456100082d9b74.m3u8|https://images.pluto.tv/channels/65e976ad0d456100082d9b74/colorLogoPNG.png|ChappellesShow.se@DK
+Comedy Central|https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8|https://images.pluto.tv/channels/61c0989431084d0007eab12d/colorLogoPNG.png|ComedyCentral.se@DK
+Comedy Central Roast|https://jmp2.uk/plu-6641fd41b18d700008e7e2b8.m3u8|https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png|ComedyCentralRoast.se@DK
+Dallas Cowboys Cheerleaders|https://jmp2.uk/plu-64e87c6b28cec700088ceb55.m3u8|https://images.pluto.tv/channels/64e87c6b28cec700088ceb55/colorLogoPNG.png|DallasCowboysCheerleaders.se@DK
+Dating Naked UK|https://jmp2.uk/plu-692edc78d52ea9e4858cf78f.m3u8|https://images.pluto.tv/channels/692edc78d52ea9e4858cf78f/colorLogoPNG_1768226003744.png|DatingNakedUK.se@DK
+Den gule sofa med Allan Sindberg|https://jmp2.uk/plu-66b22714d512590008c3d573.m3u8|https://images.pluto.tv/channels/66b22714d512590008c3d573/colorLogoPNG.png|DengulesofamedAllanSindberg.se@DK
+EbS|https://streams.prd.commavservices.eu/live/ebs/index.m3u8|https://i.imgur.com/DIIRPNN.png|EbS.be@SD
+EbS+|https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8|https://i.imgur.com/7V012zQ.png|EbSPlus.be@SD
+Everybody Hates Chris|https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8|https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/colorLogoPNG.png|EverybodyHatesChris.se@DK
+Familien fra Bryggen|https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8|https://images.pluto.tv/channels/61c19c8c9863900007acaa57/colorLogoPNG.png|FamilienfraBryggen.se@DK
+FBoy Island|https://jmp2.uk/plu-6790d6c7bc03978b9bfbfd44.m3u8|https://images.pluto.tv/channels/6790d6c7bc03978b9bfbfd44/colorLogoPNG.png|FBoyIsland.se@DK
+FCK Lovinderne|https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8|https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/colorLogoPNG_1756124331035.png|FCKLovinderne.se@DK
+For laekker til love|https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8|https://images.pluto.tv/channels/6272511cb389bb0007b30b09/colorLogoPNG.png|Forlaekkertillove.se@DK
+Forsidefruer|https://jmp2.uk/plu-61c19dcefbb4b50007d242e1.m3u8|https://images.pluto.tv/channels/61c19dcefbb4b50007d242e1/colorLogoPNG.png|Forsidefruer.se@DK
+Geordie Shore|https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8|https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png|GeordieShore.se@DK
+Gustav & Linse pa udebane|https://jmp2.uk/plu-69c290eeed1b1f1acb446dd8.m3u8|https://images.pluto.tv/channels/69c290eeed1b1f1acb446dd8/colorLogoPNG_1778675778733.png|GustavLinsepaudebane.se@DK
+House of Lies|https://jmp2.uk/plu-693ae62a43fe00a023e76e0d.m3u8|https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png|HouseofLies.se@DK
+Investigation Discovery|https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985|https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png|InvestigationDiscovery.se@SD
+Jersey Shore Family Vacation|https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8|https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png|JerseyShoreFamilyVacation.se@DK
+Judge Judy|https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8|https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoPNG.png|JudgeJudy.se@DK
+Key & Peele|https://jmp2.uk/plu-65cba715dc10a40008034917.m3u8|https://images.pluto.tv/channels/65cba715dc10a40008034917/colorLogoPNG.png|KeyPeele.se@DK
+Koch'en pa toppen|https://jmp2.uk/plu-660d667519ca71000849a1e1.m3u8|https://images.pluto.tv/channels/660d667519ca71000849a1e1/colorLogoPNG.png|Kochenpatoppen.se@DK
+Langt fra Bryggen|https://jmp2.uk/plu-654a3fe6986ad20008a42add.m3u8|https://images.pluto.tv/channels/654a3fe6986ad20008a42add/colorLogoPNG.png|LangtfraBryggen.se@DK
+Luksusfaelden|https://jmp2.uk/plu-61c19b7785706b00072d421a.m3u8|https://images.pluto.tv/channels/61c19b7785706b00072d421a/colorLogoPNG.png|Luksusfaelden.se@DK
+Man with a Plan|https://jmp2.uk/plu-678f88bb272ded16b1558c5e.m3u8|https://images.pluto.tv/channels/678f88bb272ded16b1558c5e/colorLogoPNG.png|ManwithaPlan.se@DK
+MasterChef Danmarks storste madtalenter|https://jmp2.uk/plu-61c19edbf535220007075c4e.m3u8|https://images.pluto.tv/channels/61c19edbf535220007075c4e/colorLogoPNG.png|MasterChefDanmarksstorstemadtalenter.se@DK
+Med kniven for struben|https://jmp2.uk/plu-63e3b33e8795f300087e6a46.m3u8|https://images.pluto.tv/channels/63e3b33e8795f300087e6a46/colorLogoPNG.png|Medknivenforstruben.se@DK
+Medium|https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8|https://images.pluto.tv/channels/68f0f54ca362b63a8df4d5a9/colorLogoPNG_1760622009795.png|Medium.se@DK
+Merry Christmas from Viafree|https://jmp2.uk/plu-63048147b09fd60007847a08.m3u8|https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoPNG.png|MerryChristmasfromViafree.se@DK
+Mit plastikmareridt|https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8|https://images.pluto.tv/channels/643814ef479f6400086ff043/colorLogoPNG.png|Mitplastikmareridt.se@DK
+MTV Ex On The Beach|https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8|https://images.pluto.tv/channels/61c0909b872c650008ed42e4/colorLogoPNG.png|MTVExOnTheBeach.se@DK
+MTV The Hills|https://jmp2.uk/plu-61c09039ebd75200072587f9.m3u8|https://images.pluto.tv/channels/61c09039ebd75200072587f9/colorLogoPNG.png|MTVTheHills.se@DK
+NCIS: Det bedste med Gibbs|https://jmp2.uk/plu-6901d952ec12c3c759fdc7cd.m3u8|https://images.pluto.tv/channels/6901d952ec12c3c759fdc7cd/colorLogoPNG_1763121346503.png|NCISDetbedstemedGibbs.se@DK
+NCIS: Det bedste med Tony & Ziva|https://jmp2.uk/plu-68921b2f4fa995eff24df6c8.m3u8|https://images.pluto.tv/channels/68921b2f4fa995eff24df6c8/colorLogoPNG_1756105299557.png|NCISDetbedstemedTonyZiva.se@DK
+NonStop Kung Fu|https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8|https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png|NonStopKungFu.se@DK
+Paradise|https://jmp2.uk/plu-629e095e511d4b00070c9f44.m3u8|https://images.pluto.tv/channels/629e095e511d4b00070c9f44/colorLogoPNG.png|Paradise.se@DK
+Paradise Hotel|https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8|https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png|ParadiseHotel.se@DK
+Paradise Hotel: Under lagnerne|https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8|https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png|ParadiseHotelUnderlagnerne.se@DK
+Pluto TV Alien Invasion|https://jmp2.uk/plu-650999b86a841400083bd1ab.m3u8|https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png|PlutoTVAlienInvasion.se@DK
+Pluto TV Bud & Terence|https://jmp2.uk/plu-65b915b1dc10a40008d53797.m3u8|https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png|PlutoTVBudTerence.se@DK
+Pluto TV Danske klassikere|https://jmp2.uk/plu-67d2b814fe36d6e7b1d2318a.m3u8|https://images.pluto.tv/channels/67d2b814fe36d6e7b1d2318a/colorLogoPNG.png|PlutoTVDanskeklassikere.se@DK
+Pluto TV Dokumentar|https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8|https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png|PlutoTVDokumentar.se@DK
+Pluto TV Film|https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8|https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png|PlutoTVFilm.se@DK
+Pluto TV Fishing|https://jmp2.uk/plu-619e1874e0d3a7000729a036.m3u8|https://images.pluto.tv/channels/619e1874e0d3a7000729a036/colorLogoPNG.png|PlutoTVFishing.se@DK
+Pluto TV Handbold Highlights|https://jmp2.uk/plu-68dfa431cc3c6cd904053100.m3u8|https://images.pluto.tv/channels/68dfa431cc3c6cd904053100/colorLogoPNG_1761838112979.png|PlutoTVHandboldHighlights.se@DK
+Pluto TV Handbold Live|https://jmp2.uk/plu-6618f54baec96800081525ec.m3u8|https://images.pluto.tv/channels/6618f54baec96800081525ec/colorLogoPNG_1762173655031.png|PlutoTVHandboldLive.se@DK
+Pluto TV Harlequin|https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8|https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png|PlutoTVHarlequin.se@DK
+Pluto TV John Wayne|https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8|https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png|PlutoTVJohnWayne.se@DK
+Pluto TV Juniorklubben|https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8|https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png|PlutoTVJuniorklubben.se@DK
+Pluto TV Klassiske tegnefilm|https://jmp2.uk/plu-67f508992ebe80e2929b5c98.m3u8|https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/colorLogoPNG_1748955041610.png|PlutoTVKlassisketegnefilm.se@DK
+Pluto TV Kultfilm|https://jmp2.uk/plu-63dbe7ed51f5d000083e9499.m3u8|https://images.pluto.tv/channels/63dbe7ed51f5d000083e9499/colorLogoPNG.png|PlutoTVKultfilm.se@DK
+Pluto TV Motor|https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8|https://images.pluto.tv/channels/68ac51dede4a734954b5a67a/colorLogoPNG_1761126157471.png|PlutoTVMotor.se@DK
+Pluto TV Romantik|https://jmp2.uk/plu-63a1c954d3897300079fcb12.m3u8|https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoPNG_1767773445743.png|PlutoTVRomantik.se@DK
+Pluto TV Snooker 900|https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8|https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png|PlutoTVSnooker900.se@DK
+Pluto TV Space|https://jmp2.uk/plu-61b86c6ef30f5d0007e4c6d1.m3u8|https://images.pluto.tv/channels/61b86c6ef30f5d0007e4c6d1/colorLogoPNG.png|PlutoTVSpace.se@DK
+Pluto TV Sport|https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8|https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png|PlutoTVSport.se@DK
+Pluto TV Star Trek|https://jmp2.uk/plu-61c1979dfa307000070bbe4d.m3u8|https://images.pluto.tv/channels/61c1979dfa307000070bbe4d/colorLogoPNG.png|PlutoTVStarTrek.se@DK
+Pluto TV Tegnefilm|https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8|https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png|PlutoTVTegnefilm.se@DK
+Pluto TV Ungdomsserier|https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8|https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png|PlutoTVUngdomsserier.se@DK
+Pluto TV Verdenskrigene|https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8|https://images.pluto.tv/channels/677d397b60fbeb00084b0bff/colorLogoPNG_1759437735629.png|PlutoTVVerdenskrigene.se@DK
+Pluto TV Wild West|https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8|https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png|PlutoTVWildWest.se@DK
+PodRadio pa Pluto TV|https://jmp2.uk/plu-67f79fdb3481170e68c0bc38.m3u8|https://images.pluto.tv/channels/67f79fdb3481170e68c0bc38/colorLogoPNG_1748943874109.png|PodRadiopaPlutoTV.se@DK
+r8Dio TV|https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8|https://images.pluto.tv/channels/698ddf5a8c21a5f2d64c14a8/colorLogoPNG_1774610552478.png|r8DioTV.se@DK
+Reno 911|https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8|https://images.pluto.tv/channels/65e9766eec9fda0008cb418a/colorLogoPNG.png|Reno911.se@DK
+Ridiculousness: Nye afsnit|https://jmp2.uk/plu-68dfa160cc3c6cd90404d798.m3u8|https://images.pluto.tv/channels/68dfa160cc3c6cd90404d798/colorLogoPNG_1762543256959.png|RidiculousnessNyeafsnit.se@DK
+Robinson Ekspeditionen|https://jmp2.uk/plu-63a42df60cc44a0007dd47f8.m3u8|https://images.pluto.tv/channels/63a42df60cc44a0007dd47f8/colorLogoPNG.png|RobinsonEkspeditionen.se@DK
+Sabrina the Teenage Witch|https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8|https://images.pluto.tv/channels/6512ecf63a0d700008db506a/colorLogoPNG.png|SabrinatheTeenageWitch.se@DK
+Scorpion|https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8|https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png|Scorpion.se@DK
+Skonne ombygninger|https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8|https://images.pluto.tv/channels/61c19d329b8260000744331b/colorLogoPNG.png|Skonneombygninger.se@DK
+South Park Armageddon|https://jmp2.uk/plu-660bff28516d260008479e23.m3u8|https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoPNG.png|SouthParkArmageddon.se@DK
+South Park Rockin' Out|https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8|https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoPNG.png|SouthParkRockinOut.se@DK
+South Park: Butters Collection|https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8|https://images.pluto.tv/channels/65d87a66ec9fda0008a5ac11/colorLogoPNG.png|SouthParkButtersCollection.se@DK
+South Park: Into the Stars|https://jmp2.uk/plu-664f0eaa8ce31100088036bd.m3u8|https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoPNG.png|SouthParkIntotheStars.se@DK
+Star Trek Movies|https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8|https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png|StarTrekMovies.se@DK
+Star Trek: The Original Series|https://jmp2.uk/plu-693add137e308621c051e733.m3u8|https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png|StarTrekTheOriginalSeries.se@DK
+SvampeBob Firkant|https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8|https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png|SvampeBobFirkant.se@DK
+The Daily Show|https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8|https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoPNG.png|TheDailyShow.se@DK
+The L Word|https://jmp2.uk/plu-693ae48864476d678e9b6235.m3u8|https://images.pluto.tv/channels/693ae48864476d678e9b6235/colorLogoPNG_1768226798170.png|TheLWord.se@DK
+The Millers|https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8|https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoPNG_1776168453662.png|TheMillers.se@DK
+The Twilight Zone|https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8|https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoPNG.png|TheTwilightZone.se@DK
+Til julefrokost hos r8Dio|https://jmp2.uk/plu-69256bd7db5cc2f81d8a1a08.m3u8|https://images.pluto.tv/channels/69256bd7db5cc2f81d8a1a08/colorLogoPNG_1764256965972.png|Tiljulefrokosthosr8Dio.se@DK
+Til Middag Hos|https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8|https://images.pluto.tv/channels/61c1a05ef30f5d0007e562f3/colorLogoPNG.png|TilMiddagHos.se@DK
+Viafree Movies|https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8|https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png|ViafreeMovies.se@DK
+Wildfire|https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8|https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png|Wildfire.se@DK
