@@ -1,4 +1,4 @@
 # nyheder
 # Format: kanalnavn|stream_url|logo|epg_id
 TV 2 News|https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566|åbenmund.jpg|TV2News.dk@SD
-TV 2 Kosmopol|https://cdn-lt-live.tv2lorry.dk/env/cluster-1-d.live.nvp1/live/hls/p/2045321/e/1_grusx1zd/tl/main/st/0/t/rCct87c-v2SFFCvQK1BBOg/index-s32.m3u8|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6h9I1Tm2VmWjECFu0gTXWLzpeSTjuSmhbCbrCWHofqQ&s|TV2Kosmopol.dk@SD
+TV 2 Kosmopol|https://raw.githubusercontent.com/0304mattidk-source/kanal-liste-iptv/main/streams/Kosmopol-AV.m3u8|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6h9I1Tm2VmWjECFu0gTXWLzpeSTjuSmhbCbrCWHofqQ&s|TV2Kosmopol.dk@SD
