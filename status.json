@@ -6,9 +6,7 @@
     "failures": 0
   },
   "http://sdream.info:8080/hls/livestream/index.m3u8": {
-    "state": "ok",
-    "video": "720p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "http://stream.kkr.dk/live/kkr/playlist.m3u8": {
@@ -68,9 +66,7 @@
     "failures": 0
   },
   "https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8": {
-    "state": "ok",
-    "video": "1080p h264",
-    "audio": "aac",
+    "state": "restricted",
     "failures": 0
   },
   "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852": {
@@ -133,7 +129,7 @@
   },
   "https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd": {
     "state": "dead",
-    "failures": 1
+    "failures": 2
   },
   "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8": {
     "state": "ok",
@@ -148,15 +144,11 @@
     "failures": 0
   },
   "https://cmc-ono.amagi.tv/playlist.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "restricted",
     "failures": 0
   },
   "https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8": {
-    "state": "ok",
-    "video": "1080p h264",
-    "audio": "aac",
+    "state": "restricted",
     "failures": 0
   },
   "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8": {
@@ -212,9 +204,7 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8": {
@@ -224,6 +214,10 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8": {
+    "state": "unknown",
+    "failures": 0
+  },
+  "https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8": {
     "state": "ok",
     "video": "360p h264",
     "audio": "aac",
@@ -248,9 +242,7 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-619e1874e0d3a7000729a036.m3u8": {
@@ -267,7 +259,7 @@
   },
   "https://jmp2.uk/plu-61c09039ebd75200072587f9.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -279,13 +271,13 @@
   },
   "https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-61c0925c738ecd000882450a.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -311,13 +303,13 @@
   },
   "https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -335,7 +327,7 @@
   },
   "https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -347,19 +339,19 @@
   },
   "https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-61c19dcefbb4b50007d242e1.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -371,14 +363,12 @@
   },
   "https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8": {
@@ -431,7 +421,7 @@
   },
   "https://jmp2.uk/plu-632aff5e44111b00076ad9b1.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -461,7 +451,7 @@
   },
   "https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -473,7 +463,7 @@
   },
   "https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -515,7 +505,7 @@
   },
   "https://jmp2.uk/plu-64e87c6b28cec700088ceb55.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -533,7 +523,7 @@
   },
   "https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -557,7 +547,7 @@
   },
   "https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -569,31 +559,31 @@
   },
   "https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-65cba715dc10a40008034917.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-65cba73611ced700082123bc.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -605,7 +595,7 @@
   },
   "https://jmp2.uk/plu-660bff28516d260008479e23.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -623,7 +613,7 @@
   },
   "https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -635,7 +625,7 @@
   },
   "https://jmp2.uk/plu-664f0eaa8ce31100088036bd.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -659,7 +649,7 @@
   },
   "https://jmp2.uk/plu-66b22714d512590008c3d573.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -707,13 +697,13 @@
   },
   "https://jmp2.uk/plu-6790d6c7bc03978b9bfbfd44.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-67a09ddc21af380008088dc3.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -724,9 +714,7 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-67f508992ebe80e2929b5c98.m3u8": {
@@ -791,13 +779,13 @@
   },
   "https://jmp2.uk/plu-68dfa431cc3c6cd904053100.m3u8": {
     "state": "ok",
-    "video": "360p h264",
+    "video": "576p h264",
     "audio": "aac",
     "failures": 0
   },
   "https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8": {
     "state": "ok",
-    "video": "576p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -887,7 +875,7 @@
   },
   "https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8": {
     "state": "ok",
-    "video": "468p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -924,9 +912,7 @@
     "failures": 0
   },
   "https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8": {
-    "state": "ok",
-    "video": "720p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8": {
