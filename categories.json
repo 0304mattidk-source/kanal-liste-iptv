@@ -100,5 +100,11 @@
     "name": "Internationale",
     "path": "kategorier/internationale/kanaler.txt",
     "logo_directory": "kategorier/internationale/logos"
+  },
+  {
+    "id": "musik",
+    "name": "Musik",
+    "path": "kategorier/musik/kanaler.txt",
+    "logo_directory": "kategorier/musik/logos"
   }
 ]

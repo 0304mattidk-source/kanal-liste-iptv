@@ -1,0 +1,46 @@
+name: Kanalkontrol og musik
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['kategorier/**', 'categories.json', 'scripts/check.py', '.github/workflows/kanaler.yml']
+concurrency:
+  group: channel-check
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python3 scripts/check.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: |
+            status.json
+            kategorier/musik/kanaler.txt
+            STATUS.md
+  save:
+    needs: scan
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: results
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add status.json kategorier/musik/kanaler.txt STATUS.md
+          git diff --cached --quiet || (git commit -m 'Opdater kanalstatus og musik' && git push origin HEAD:main)
