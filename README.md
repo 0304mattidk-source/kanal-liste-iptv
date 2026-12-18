@@ -53,6 +53,7 @@ Bemærk, at playlisten er en **dansk-sproget** liste. Den indeholder derfor ogs�
 
 ## Streamstatus og rettigheder
 
-Kildelisten er community-vedligeholdt. Nogle streams kan være geografisk blokerede, midlertidigt utilgængelige eller ikke sende hele døgnet. At en URL findes i listen er ikke en garanti for, at den virker på dit TV eller at den er tilgængelig i Danmark.
+Kildelisten er community-vedligeholdt. Nogle streams kan være geografisk blokerede, midlertidigt utilgængelige eller ikke sende hele døgnet. At en URL findes i listen er ikke en garanti for, at den virker på dit TV eller at den er tilgængelig i Danmark. Github generer automatisk en liste med status på alle kanaler i dette projekt. se se status her [status](status.md)
+
 
 Brug kun streamadresser, som du har ret til at tilgå. Repositoryet indeholder links og metadata; det hoster ikke videostreamene.
