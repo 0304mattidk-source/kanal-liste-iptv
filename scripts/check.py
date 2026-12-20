@@ -37,20 +37,70 @@ def classify(message):
     return 'unknown'
 
 
+def track_labels(streams):
+    labels = set()
+    for stream in streams:
+        if stream.get('codec_type') == 'subtitle':
+            lang = (stream.get('tags') or {}).get('language', '')
+            codec = stream.get('codec_name') or 'tekst'
+            labels.add(codec + (' (' + lang + ')' if lang and lang != 'und' else ''))
+        elif stream.get('closed_captions') == 1:
+            labels.add('Indlejret CC')
+    return sorted(labels)
+
+
+def hls_labels(body):
+    if not body.lstrip().startswith(b'#EXTM3U'):
+        return []
+    labels = set()
+    for line in body.decode('utf-8', 'replace').splitlines():
+        if not line.startswith('#EXT-X-MEDIA:'):
+            continue
+        attrs = dict(re.findall(r'([A-Z-]+)=("[^"]*"|[^,]+)', line))
+        kind = attrs.get('TYPE')
+        if kind == 'SUBTITLES' and attrs.get('URI'):
+            label = 'HLS'
+        elif kind == 'CLOSED-CAPTIONS' and attrs.get('INSTREAM-ID'):
+            label = 'CC'
+        else:
+            continue
+        lang = attrs.get('LANGUAGE', '').strip('"')
+        labels.add(label + (' (' + lang + ')' if lang else ''))
+    return sorted(labels)
+
+
 def probe(url):
+    tracks = {}
+    result = check_stream(url, tracks)
+    # The TV downloads status.json. Only the GitHub report needs these fields.
+    result['_tracks'] = tracks
+    return result
+
+
+def check_stream(url, tracks):
     if not public(url):
         return {'state': 'unknown'}
     try:
         result = subprocess.run([
             'ffprobe', '-v', 'error', '-protocol_whitelist', 'http,https,tcp,tls,crypto',
             '-rw_timeout', '7000000', '-read_intervals', '%+2', '-count_frames',
-            '-show_entries', 'stream=codec_type,codec_name,width,height,nb_read_frames',
+            '-show_entries', 'stream=codec_type,codec_name,width,height,nb_read_frames,closed_captions:stream_tags=language',
             '-of', 'json', url], capture_output=True, timeout=24)
         streams = json.loads(result.stdout or b'{}').get('streams', [])
+        tracks['detected'] = track_labels(streams)
         decoded = [s for s in streams if str(s.get('nb_read_frames', '')).isdigit()
                    and int(s['nb_read_frames']) > 0]
         video = next((s for s in decoded if s['codec_type'] == 'video'), None)
         audio = next((s for s in decoded if s['codec_type'] == 'audio'), None)
+        if not tracks['detected'] and (not result.returncode or '.m3u8' in url.lower()):
+            # Some FFmpeg versions skip separate WebVTT playlists.
+            try:
+                with urlopen(url, timeout=5) as response:
+                    first = response.read(16)
+                    if first.lstrip().startswith(b'#EXTM3U'):
+                        tracks['listed'] = hls_labels(first + response.read(65536))
+            except Exception:
+                pass  # An optional metadata request cannot change playback status.
         if video and audio and not result.returncode:
             return dict(state='ok', video=str(video.get('height', '?'))+'p '+video.get('codec_name',''),
                         audio=audio.get('codec_name','?'))
@@ -111,10 +161,11 @@ def main():
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         note = 'Musikkilden kunne ikke læses. Eksisterende kanaler er bevaret.'
         new = []
-    status = {}
+    status, captions = {}, {}
     with futures.ThreadPoolExecutor(8) as pool:
         targets = sorted(urls | {r[1] for r in new})
         for url, result in zip(targets, pool.map(probe, targets)):
+            captions[url] = result.pop('_tracks')
             result['failures'] = previous.get(url, {}).get('failures', 0)+1 if result['state']=='dead' else 0
             status[url] = result
     additions = []
@@ -132,13 +183,30 @@ def main():
     Path('status.json').write_text(json.dumps({u:status[u] for u in sorted(urls)}, indent=2)+'\n')
     labels = dict(ok='Lyd og billede', unknown='Usikker', geo='Geoblokeret', restricted='Adgang afvist', dead='404/410')
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
+    def caption(url):
+        data = captions[url]
+        for key, prefix in [('detected', 'Spor'), ('listed', 'Annonceret')]:
+            if data.get(key):
+                value = ', '.join(data[key])
+                return prefix + ' · ' + re.sub(r'[^a-zA-Z0-9(), ._-]', '', value)[:120]
+        return 'Ikke fundet' if status[url]['state'] == 'ok' else 'Ukendt'
+
+    matches = sorted({(name, caption(url)) for name, url, _, _ in rows
+                      if status[url]['state'] == 'ok' and caption(url).startswith(('Spor', 'Annonceret'))})
     report = ['# Kanalstatus', '', now, '', f'{len(new)} musikstreams vurderet. {len(additions)} tilføjet.', note,
               '', 'Målt fra GitHub. Tilgængelighed i Danmark kan afvige.', '',
-              '| Kanal | Resultat | Video | Lyd | 404/410 i træk |','|---|---|---|---|---|']
+              '## Undertekster', '',
+              'Spor betyder, at FFprobe registrerede et spor eller indlejret CC. '
+              'Annonceret betyder, at spillelisten nævner undertekster. '
+              'Den korte test kan overse spor. TV-kompatibilitet og synlig tekst er ikke bekræftet.', '',
+              f'{len(matches)} kanaler med lyd, billede og tegn på undertekster.', '']
+    report.extend(f'- **{html.escape(name)}** — {label}' for name, label in matches)
+    report.extend(['', '## Alle kanaler', '', '| Kanal | Resultat | Video | Lyd | Undertekster | 404/410 i træk |',
+                   '|---|---|---|---|---|---|'])
     for name, url, _, _ in rows:
         item = status[url]
-        report.append('| {} | {} | {} | {} | {} |'.format(html.escape(name), labels[item['state']],
-                      item.get('video','—'), item.get('audio','—'), item['failures']))
+        report.append('| {} | {} | {} | {} | {} | {} |'.format(html.escape(name), labels[item['state']],
+                      item.get('video','—'), item.get('audio','—'), caption(url), item['failures']))
     Path('STATUS.md').write_text('\n'.join(report)+'\n')
 
 
