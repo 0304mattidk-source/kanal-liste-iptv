@@ -1,0 +1,20 @@
+name: Internationale undertekster
+on:
+  schedule:
+    - cron: '12 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/international.py', '.github/workflows/undertekster.yml']
+permissions:
+  contents: read
+concurrency: international-subtitles
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/international.py
