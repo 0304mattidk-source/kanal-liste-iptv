@@ -44,3 +44,4 @@ Yo! MTV|https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8|https://images.pluto.t
 Vevo '80s|https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8|https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg|Vevo80s.us
 Vevo R&B|https://jmp2.uk/plu-5da0d83f66c9700009b96d0e.m3u8|https://images.pluto.tv/channels/5da0d83f66c9700009b96d0e/featuredImage.jpg|VevoRB.us
 WVCU-LP|https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8|https://upload.wikimedia.org/wikipedia/en/0/0f/WVCU-LP_2015.PNG|WVCULP.us
+EBS Musika|https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8|https://i.imgur.com/lSpplhD.png|EBSMusika.us
