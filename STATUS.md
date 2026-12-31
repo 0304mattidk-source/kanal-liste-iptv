@@ -1,6 +1,6 @@
 # Kanalstatus
 
-2026-12-30 19:44 UTC
+2026-12-31 06:49 UTC
 
 3 musikstreams vurderet. 0 tilføjet.
 
@@ -16,8 +16,8 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 - **CMT Equal Play** — Spor · webvtt (en)
 - **Classica** — Spor · webvtt (en)
 - **TV 2/Bornholm** — Annonceret · CC
-- **Vevo &#x27;70s** — Spor · webvtt (en)
 - **Vevo &#x27;80s** — Spor · webvtt (en)
+- **Vevo Country** — Spor · webvtt (en)
 - **Vevo R&amp;B** — Spor · webvtt (en)
 
 ## Alle kanaler
@@ -33,11 +33,11 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 | DRTV | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
 | Kanal 4 | Usikker | — | — | Ukendt | 0 |
 | Kanal 5 | Usikker | — | — | Ukendt | 0 |
-| Kanal Hovedstaden | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
+| Kanal Hovedstaden | Usikker | — | — | Ukendt | 0 |
 | KKRtv | Usikker | — | — | Ukendt | 0 |
 | TV 2 | Usikker | — | — | Ukendt | 0 |
 | TV 2/Bornholm | Lyd og billede | 270p h264 | aac | Annonceret · CC | 0 |
-| TV 2 Fyn | 404/410 | — | — | Ukendt | 37 |
+| TV 2 Fyn | 404/410 | — | — | Ukendt | 38 |
 | TV 2 News | Usikker | — | — | Ukendt | 0 |
 | TV 2 Sport | Usikker | — | — | Ukendt | 0 |
 | TV3 | Usikker | — | — | Ukendt | 0 |
@@ -317,8 +317,8 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 | LIVExLIVE | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | MBC America | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
 | MCN6 Music Channel | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
-| Metaleitor TV | Adgang afvist | — | — | Ukendt | 0 |
-| MTV Biggest Pop | Usikker | — | — | Annonceret · HLS (pt) | 0 |
+| Metaleitor TV | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
+| MTV Biggest Pop | Usikker | — | — | Ukendt | 0 |
 | MTV Classic | Usikker | — | — | Ukendt | 0 |
 | MTV Flow Latino | Usikker | — | — | Ukendt | 0 |
 | MTV Spankin&#x27; New | Usikker | — | — | Ukendt | 0 |
@@ -329,11 +329,11 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 | Spirit TV | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
 | Stingray Greatest Holiday Hits | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | The Country Network | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
-| TVS Music Network | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
-| Vevo 2K | Usikker | — | — | Spor · webvtt (en) | 0 |
-| Vevo &#x27;70s | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
-| Vevo &#x27;90s | Usikker | — | — | Spor · webvtt (en) | 0 |
-| Vevo Country | Usikker | — | — | Spor · webvtt (en) | 0 |
+| TVS Music Network | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
+| Vevo 2K | Usikker | — | — | Ukendt | 0 |
+| Vevo &#x27;70s | Usikker | — | — | Spor · webvtt (en) | 0 |
+| Vevo &#x27;90s | Usikker | — | — | Ukendt | 0 |
+| Vevo Country | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
 | Vevo Latino | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
 | Vevo Pop | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
 | Vevo True School Hip-Hop | Usikker | — | — | Ukendt | 0 |
