@@ -1,6 +1,6 @@
 # Kanalstatus
 
-2027-01-01 07:14 UTC
+2027-01-01 20:02 UTC
 
 3 musikstreams vurderet. 0 tilføjet.
 
@@ -11,11 +11,15 @@ Målt fra GitHub. Tilgængelighed i Danmark kan afvige.
 
 Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret betyder, at spillelisten nævner undertekster. Den korte test kan overse spor. TV-kompatibilitet og synlig tekst er ikke bekræftet.
 
-4 kanaler med lyd, billede og tegn på undertekster.
+8 kanaler med lyd, billede og tegn på undertekster.
 
 - **CMT Equal Play** — Spor · webvtt (en)
+- **Classica** — Spor · webvtt (en)
+- **Pluto TV Space** — Spor · webvtt (en)
 - **TV 2/Bornholm** — Annonceret · CC
 - **Vevo &#x27;70s** — Spor · webvtt (en)
+- **Vevo &#x27;80s** — Spor · webvtt (en)
+- **Vevo Country** — Spor · webvtt (en)
 - **Vevo R&amp;B** — Spor · webvtt (en)
 
 ## Alle kanaler
@@ -35,7 +39,7 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 | KKRtv | Usikker | — | — | Ukendt | 0 |
 | TV 2 | Usikker | — | — | Ukendt | 0 |
 | TV 2/Bornholm | Lyd og billede | 270p h264 | aac | Annonceret · CC | 0 |
-| TV 2 Fyn | 404/410 | — | — | Ukendt | 40 |
+| TV 2 Fyn | 404/410 | — | — | Ukendt | 41 |
 | TV 2 News | Usikker | — | — | Ukendt | 0 |
 | TV 2 Sport | Usikker | — | — | Ukendt | 0 |
 | TV3 | Usikker | — | — | Ukendt | 0 |
@@ -133,7 +137,7 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 | Investigation Discovery | Usikker | — | — | Ukendt | 0 |
 | Pluto TV Alien Invasion | Usikker | — | — | Ukendt | 0 |
 | Pluto TV Dokumentar | Usikker | — | — | Ukendt | 0 |
-| Pluto TV Space | Usikker | — | — | Ukendt | 0 |
+| Pluto TV Space | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
 | Pluto TV Verdenskrigene | Usikker | — | — | Ukendt | 0 |
 | 7th Heaven | Usikker | — | — | Ukendt | 0 |
 | 2900 Happiness | Usikker | — | — | Ukendt | 0 |
@@ -267,7 +271,7 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 | Pluto TV Motor | Usikker | — | — | Ukendt | 0 |
 | Pluto TV Romantik | Usikker | — | — | Ukendt | 0 |
 | Pluto TV Snooker 900 | Usikker | — | — | Ukendt | 0 |
-| Pluto TV Space | Usikker | — | — | Ukendt | 0 |
+| Pluto TV Space | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
 | Pluto TV Sport | Usikker | — | — | Ukendt | 0 |
 | Pluto TV Star Trek | Usikker | — | — | Ukendt | 0 |
 | Pluto TV Tegnefilm | Usikker | — | — | Ukendt | 0 |
@@ -304,34 +308,34 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 | Botflix Radioo | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | BPX TV Radio | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
 | California Music Channel | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
-| Classica | Usikker | — | — | Spor · webvtt (en) | 0 |
+| Classica | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
 | Clubbing TV | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
 | CMC-USA Country Music Channel | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
 | CMT Equal Play | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
 | Harmony Gospel Music TV | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | High Vision TV | Lyd og billede | 576p h264 | aac | Ikke fundet | 0 |
-| HMI PROMZ NEWS | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
+| HMI PROMZ NEWS | Usikker | — | — | Ukendt | 0 |
 | HTV | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
 | LIVExLIVE | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | MBC America | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
 | MCN6 Music Channel | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | Metaleitor TV | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
-| MTV Biggest Pop | Usikker | — | — | Ukendt | 0 |
+| MTV Biggest Pop | Usikker | — | — | Spor · webvtt (pt) | 0 |
 | MTV Classic | Usikker | — | — | Ukendt | 0 |
 | MTV Flow Latino | Usikker | — | — | Ukendt | 0 |
 | MTV Spankin&#x27; New | Usikker | — | — | Ukendt | 0 |
 | NEW K-POP | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | Pleasant Programming | Lyd og billede | 480p h264 | aac | Ikke fundet | 0 |
-| Pluto TV Shows por Stingray | Usikker | — | — | Ukendt | 0 |
+| Pluto TV Shows por Stingray | Usikker | — | — | Annonceret · HLS (pt) | 0 |
 | RJTV | Lyd og billede | 480p h264 | aac | Ikke fundet | 0 |
 | Spirit TV | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
 | Stingray Greatest Holiday Hits | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | The Country Network | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
-| TVS Music Network | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
-| Vevo 2K | Usikker | — | — | Ukendt | 0 |
-| Vevo &#x27;70s | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
-| Vevo &#x27;90s | Usikker | — | — | Ukendt | 0 |
-| Vevo Country | Usikker | — | — | Spor · webvtt (en) | 0 |
+| TVS Music Network | Lyd og billede | 480p h264 | aac | Ikke fundet | 0 |
+| Vevo 2K | Usikker | — | — | Spor · webvtt (en) | 0 |
+| Vevo &#x27;70s | Lyd og billede | 576p h264 | aac | Spor · webvtt (en) | 0 |
+| Vevo &#x27;90s | Usikker | — | — | Spor · webvtt (en) | 0 |
+| Vevo Country | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
 | Vevo Latino | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
 | Vevo Pop | Lyd og billede | 360p h264 | aac | Ikke fundet | 0 |
 | Vevo True School Hip-Hop | Usikker | — | — | Ukendt | 0 |
@@ -339,7 +343,7 @@ Spor betyder, at FFprobe registrerede et spor eller indlejret CC. Annonceret bet
 | Video Mix TV | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | WOX TV | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
 | Yo! MTV | Usikker | — | — | Ukendt | 0 |
-| Vevo &#x27;80s | Usikker | — | — | Ukendt | 0 |
+| Vevo &#x27;80s | Lyd og billede | 360p h264 | aac | Spor · webvtt (en) | 0 |
 | Vevo R&amp;B | Lyd og billede | 576p h264 | aac | Spor · webvtt (en) | 0 |
 | WVCU-LP | Lyd og billede | 720p h264 | aac | Ikke fundet | 0 |
 | EBS Musika | Lyd og billede | 1080p h264 | aac | Ikke fundet | 0 |
