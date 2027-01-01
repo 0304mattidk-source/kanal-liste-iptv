@@ -131,7 +131,7 @@
   },
   "https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd": {
     "state": "dead",
-    "failures": 39
+    "failures": 40
   },
   "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8": {
     "state": "ok",
@@ -204,9 +204,7 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-5da0d83f66c9700009b96d0e.m3u8": {
@@ -228,9 +226,7 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8": {
@@ -693,7 +689,7 @@
   },
   "https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8": {
     "state": "ok",
-    "video": "480p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -748,7 +744,9 @@
     "failures": 0
   },
   "https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8": {
-    "state": "restricted",
+    "state": "ok",
+    "video": "360p h264",
+    "audio": "aac",
     "failures": 0
   },
   "https://www.woxtv.net/senal/woxtv.m3u8": {
