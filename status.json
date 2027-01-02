@@ -26,9 +26,7 @@
     "failures": 0
   },
   "https://30a-tv.com/feeds/ceftech/30atvmusic.m3u8": {
-    "state": "ok",
-    "video": "720p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8": {
@@ -131,7 +129,7 @@
   },
   "https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd": {
     "state": "dead",
-    "failures": 41
+    "failures": 42
   },
   "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8": {
     "state": "ok",
@@ -216,15 +214,11 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8": {
-    "state": "ok",
-    "video": "576p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8": {
@@ -234,9 +228,7 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8": {
@@ -260,9 +252,7 @@
     "failures": 0
   },
   "https://jmp2.uk/plu-61b86c6ef30f5d0007e4c6d1.m3u8": {
-    "state": "ok",
-    "video": "360p h264",
-    "audio": "aac",
+    "state": "unknown",
     "failures": 0
   },
   "https://jmp2.uk/plu-61c09039ebd75200072587f9.m3u8": {
@@ -697,7 +687,7 @@
   },
   "https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8": {
     "state": "ok",
-    "video": "480p h264",
+    "video": "360p h264",
     "audio": "aac",
     "failures": 0
   },
@@ -746,7 +736,9 @@
     "failures": 0
   },
   "https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8": {
-    "state": "unknown",
+    "state": "ok",
+    "video": "720p h264",
+    "audio": "aac",
     "failures": 0
   },
   "https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8": {
